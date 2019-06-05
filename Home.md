@@ -6,3 +6,11 @@
 - 6/1 static page 설정 변경 및 sidebar, manu, category 생성
 - 6/2 document 1 번역 및 static page upload
 - 6/3 document 3 번역 및 static page upload
+
+조재영
+---
+날짜 추가 예정
+- pytest 본 project에 처음 issue 생성 및 피드백 받음
+- 새로운 branch theme에서 master/docs로 파일 이동 -> 새로운 static page 적용
+- document chapter 2 번역
+- 5개의 pytest test code 만듦
