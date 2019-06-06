@@ -14,3 +14,4 @@
 - 새로운 branch theme에서 master/docs로 파일 이동 -> 새로운 static page 적용
 - document chapter 2 번역
 - 5개의 pytest test code 만듦
+- 6/6 한국어 가능하게 언어 설정 중(?)
