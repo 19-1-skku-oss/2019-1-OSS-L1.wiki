@@ -6,6 +6,8 @@
 - 6/1 static page 설정 변경 및 sidebar, manu, category 생성
 - 6/2 document 1 번역 및 static page upload
 - 6/3 document 3 번역 및 static page upload
+- 6/6 document 5-(1) 번역 및 static page upload
+- 6/7 document 5-(2) 번역 및 static page upload
 
 조재영
 ---
