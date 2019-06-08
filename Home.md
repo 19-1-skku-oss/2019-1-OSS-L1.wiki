@@ -17,3 +17,9 @@
 - document chapter 2 번역
 - 5개의 pytest test code 만듦
 - 6/6 한국어 가능하게 언어 설정 중(?)
+
+이영숙
+---
+- readme.md & wiki 수정
+- Pytest test code 업로드(약 10개)
+- 6/4 static page 테마 변경(branch theme 생성 및 커밋)
