@@ -3,7 +3,7 @@
 ---
 - 5/24 static page 생성 및 테마 적용
 - 5/25 static page 첫 post 생성
-- 6/1 static page 설정 변경 및 sidebar, manu, category 생성
+- 6/1 static page 설정 변경 및 sidebar, menu, category 생성
 - 6/2 document 1 번역 및 static page upload
 - 6/3 document 3 번역 및 static page upload
 - 6/6 document 5-(1) 번역 및 static page upload
@@ -24,6 +24,12 @@
 
 이영숙
 ---
-- readme.md & wiki 수정
+- README.md & wiki 수정
 - Pytest test code 업로드(약 10개)
 - 6/4 static page 테마 변경(branch theme 생성 및 커밋)
+
+장형준
+---
+- README.md 수정
+- Pytest document에 있는 코드 업로드
+- Pytest에 코드를 실행했을때 나온 결과를 스크린샷을 해서 업로드
