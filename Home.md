@@ -21,6 +21,9 @@
 - 6/9 새 테마에 sidebar 완료
 - 6/9 한국어 Header tab 추가 완료
 - 6/9 새 테마 display mobile용 수정 완료
+- 6/9 about page getting-started link 복구
+- 6/9 Chapter 12 document 영문 문서 작성
+- 6/9 본 프로젝트에 두번째 Issue 올리기
 
 이영숙
 ---
