@@ -19,6 +19,8 @@
 - 5개의 pytest test code 만듦
 - 6/6 한국어 가능하게 언어 설정 완료
 - 6/8 새 테마에 sidebar 적용 중..
+- 6/9 새 테마에 sidebar 완료
+- 6/9 한국어 Header tab 추가 완료
 
 이영숙
 ---
