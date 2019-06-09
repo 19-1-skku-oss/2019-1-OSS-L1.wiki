@@ -8,6 +8,7 @@
 - 6/3 document 3 번역 및 static page upload
 - 6/6 document 5-(1) 번역 및 static page upload
 - 6/7 document 5-(2) 번역 및 static page upload
+- 6/8 document 5-(3), document 6 번역 및 static page upload
 
 조재영
 ---
