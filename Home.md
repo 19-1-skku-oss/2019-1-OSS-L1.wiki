@@ -12,11 +12,10 @@
 
 조재영
 ---
-날짜 추가 예정
-- pytest 본 project에 처음 issue 생성 및 피드백 받음
-- 새로운 branch theme에서 master/docs로 파일 이동 -> 새로운 static page 적용
-- document chapter 2 번역
-- 5개의 pytest test code 만듦
+- 6/2 pytest 본 project에 처음 issue 생성 및 피드백 받음
+- 6/4 5개의 pytest test code 만듦
+- 6/5 새로운 branch theme에서 master/docs로 파일 이동 -> 새로운 static page 적용
+- 6/5 document chapter 2 번역
 - 6/6 한국어 가능하게 언어 설정 완료
 - 6/8 새 테마에 sidebar 적용 중..
 - 6/9 새 테마에 sidebar 완료
