@@ -21,6 +21,7 @@
 - 6/8 새 테마에 sidebar 적용 중..
 - 6/9 새 테마에 sidebar 완료
 - 6/9 한국어 Header tab 추가 완료
+- 6/9 새 테마 display mobile용 수정 완료
 
 이영숙
 ---
