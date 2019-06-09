@@ -24,6 +24,7 @@
 - 6/9 about page getting-started link 복구
 - 6/9 Chapter 12 document 영문 문서 작성
 - 6/9 본 프로젝트에 두번째 Issue 올리기
+- 6/9 License check 완료. 현재 theme, pytest 모두 MIT License
 
 이영숙
 ---
