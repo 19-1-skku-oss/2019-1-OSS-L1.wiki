@@ -9,7 +9,7 @@
 > #### 5월 4주차 : <br>
 > *  L1 팀 프로젝트로 Pytest 선정 <br>
 > *  첫 static page 생성 <br>
-
+![KR static page](https://github.com/19-1-skku-oss/2019-1-OSS-L1/blob/martina/testing_martina/kr_page.png)
 
 > #### 5월 5주차 : <br>
 > *  Pytest를 사용해 보기 위한 test code 업로드 및 공유 <br>
@@ -26,7 +26,7 @@
 > *  static page 영문 버전 제작 및 편집 시작 <br>
 > *  Pytest document 번역 포스트 업로드 <br>
 > *  Pytest 본 프로젝트에 이슈 생성 <br>
-
+![EN static page](https://github.com/19-1-skku-oss/2019-1-OSS-L1/blob/martina/testing_martina/en_page.png)
 
 > #### 6월 2주차 : <br>
 > *  Wiki 최종 정리 <br>
