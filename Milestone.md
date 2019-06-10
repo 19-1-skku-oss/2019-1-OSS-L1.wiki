@@ -15,6 +15,7 @@
 > *  Pytest를 사용해 보기 위한 test code 업로드 및 공유 <br>
 > *  static page 첫 포스팅 및 레이아웃 수정 <br>
 > *  Pytest document 번역 작업 시작 <br>
+> *  Pytest 본 프로젝트에 이슈 생성 <br>
 
 
 <br>
@@ -24,6 +25,7 @@
 > *  static page 영문 / 한글 두 가지 버전 제작 착수 <br>
 > *  static page 영문 버전 제작 및 편집 시작 <br>
 > *  Pytest document 번역 포스트 업로드 <br>
+> *  Pytest 본 프로젝트에 이슈 생성 <br>
 
 
 > #### 6월 2주차 : <br>
