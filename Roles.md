@@ -38,6 +38,7 @@
 - 6/8 static page migration 작업(포스트 옮기기)
 - 6/8 chapter 4, 6, 7, 8, 10 document 번역 작업 및 업로드
 - 6/9 chapter 4, 6, 7, 8, 10 document 영문 작업 및 업로드
+- 6/10 팀 wiki 최종 정리
 <br>
 
 ---
