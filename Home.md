@@ -1,6 +1,6 @@
 # Welcome to the 2019-1-OSS-L1 wiki!
-유민종
----
+
+### 유민종
 - 5/24 static page 생성 및 테마 적용
 - 5/25 static page 첫 post 생성
 - 6/1 static page 설정 변경 및 sidebar, menu, category 생성
@@ -9,9 +9,10 @@
 - 6/6 document 5-(1) 번역 및 static page upload
 - 6/7 document 5-(2) 번역 및 static page upload
 - 6/8 document 5-(3), document 6 번역 및 static page upload
+<br>
 
-조재영
 ---
+### 조재영
 - 6/2 pytest 본 project에 처음 issue 생성 및 피드백 받음
 - 6/4 5개의 pytest test code 만듦
 - 6/5 새로운 branch theme에서 master/docs로 파일 이동 -> 새로운 static page 적용
@@ -26,9 +27,10 @@
 - 6/9 본 프로젝트에 두번째 Issue 올리기
 - 6/9 License check 완료. 현재 theme, pytest 모두 MIT License
 - 6/10 Chapter 13 document 영문 업로드
+<br>
 
-이영숙
 ---
+### 이영숙
 - README.md & wiki 수정
 - 5/24 Pytest test code 업로드(약 10개)
 - 6/4 새로운 static page 테마 생성(branch theme 생성 및 커밋) -> 영문 페이지용
@@ -38,10 +40,10 @@
 - 6/8 static page migration 작업(포스트 옮기기)
 - 6/8 chapter 4, 6, 7, 8, 10 document 번역 작업 및 업로드
 - 6/9 chapter 4, 6, 7, 8, 10 document 영문 작업 및 업로드
+<br>
 
-
-장형준
 ---
+### 장형준
 - README.md 수정
 - 영문 static page 수정
 - Pytest document에 있는 코드 업로드
