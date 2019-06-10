@@ -31,12 +31,13 @@
 ---
 - README.md & wiki 수정
 - 5/24 Pytest test code 업로드(약 10개)
-- 6/4 static page 테마 변경(branch theme 생성 및 커밋)
+- 6/4 새로운 static page 테마 생성(branch theme 생성 및 커밋) -> 영문 페이지용
+- 6/4 영문 페이지 레이아웃 수정 및 왼쪽 상단 성균관 로고 삽입
 - 6/5 영문 static page about & members 페이지 수정
 - 6/8 members 사진 수정
 - 6/8 static page migration 작업(포스트 옮기기)
-- 6/8 chapter 4, 6, 7, 8, 10 document 번역작업
-- 6/9 chapter 4, 6, 7, 8, 10 document 영문 작업
+- 6/8 chapter 4, 6, 7, 8, 10 document 번역 작업 및 업로드
+- 6/9 chapter 4, 6, 7, 8, 10 document 영문 작업 및 업로드
 
 
 장형준
