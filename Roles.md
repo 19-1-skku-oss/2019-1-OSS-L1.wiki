@@ -45,6 +45,6 @@
 ---
 ### 장형준
 - README.md 수정
-- 영문 static page 수정
+- 영문 static page 작업 및 업로드
 - Pytest document에 있는 코드 업로드
 - Pytest에 코드를 실행했을때 나온 결과를 스크린샷을 해서 업로드
