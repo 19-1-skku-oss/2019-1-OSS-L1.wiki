@@ -23,7 +23,7 @@
 # **6월(June)** 
 > #### 6월 1주차 : <br>
 > *  static page 영문 / 한글 두 가지 버전 제작 착수 <br>
-> *  static page 영문 버전 제작 및 편집 시작 <br>
+> *  새로운 static page 영문 버전 제작 및 편집 시작 <br>
 > *  Pytest document 번역 포스트 업로드 <br>
 > *  Pytest 본 프로젝트에 이슈 생성 <br>
 ![EN static page](https://github.com/19-1-skku-oss/2019-1-OSS-L1/blob/martina/testing_martina/en_page.png)
