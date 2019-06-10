@@ -1,6 +1,7 @@
 # Welcome to the 2019-1-OSS-L1 wiki!
 
 ### < 팀명 : L1 > 2019 1학기 오픈소스소프트웨어 실습
+![team](https://github.com/19-1-skku-oss/2019-1-OSS-L1/blob/martina/testing_martina/team_small.png)
 
 이름 유민종
 
