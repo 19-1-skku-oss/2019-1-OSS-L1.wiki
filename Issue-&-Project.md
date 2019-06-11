@@ -7,12 +7,14 @@
       <img src="https://github.com/19-1-skku-oss/2019-1-OSS-L1/blob/martina/testing_martina/project.png" width="400" height="300" style="margin-left:auto;margin-right:auto;display:block"/></div>
     <br>
 
-    - wiki: 팀 Wiki에 우리가 이번 실습에서 프로젝트를 진행하면서 다같이 작업한 흔적들이 최대한 임팩트 있게 남을 수 있도록 노력했다. 소주제별로 페이지를 생성하여 wiki페이지를 통해 우리팀에 대한 정보를 파악할 수 있게 만들었다.
-    <br>
+    - wiki: 팀 Wiki에 우리가 이번 실습에서 프로젝트를 진행하면서 다같이 작업한 흔적들이 최대한 임팩트 있게 남을 수 있도록 노력했다. 소주제별로 페이지를 생성하여 wiki페이지를 통해 우리팀에 대한 정보를 파악할 수 있게 만들었다. <br>
       <img src="https://github.com/19-1-skku-oss/2019-1-OSS-L1/blob/martina/testing_martina/wiki.png" width="400" height="300" style="display:block;margin: 0 auto"/>
     <br>    
 
    - fork & pull request: 한국어를 위한 정적페이지를 따로 관리하기로 했을때, 기존 것을 fork 한 후 두번째 repository에서 호스팅.
+
+   - Pytest issues : Pytest 본 프로젝트에 우리가 pytest를 공부하면서 느꼈던 어려운 점들을 질문하고 피드백 받음으로써 깃허브의 유용성을 느낄 수 있었음. <br>
+     <img src="https://github.com/19-1-skku-oss/2019-1-OSS-L1/blob/master/docs/assets/img/posts/pytest_issues.png" width="500" height="600" style="display:block;margin: 0 auto"/>
   
 <br>
 <br>
