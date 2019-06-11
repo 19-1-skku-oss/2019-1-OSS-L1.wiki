@@ -44,7 +44,10 @@
 
 ---
 ### 장형준
-- README.md 수정
-- 영문 static page 작업 및 업로드
-- Pytest document에 있는 코드 업로드
-- Pytest에 코드를 실행했을때 나온 결과를 스크린샷을 해서 업로드
+- 5/25 Pytest test code 업로드
+- 6/3 README.md 수정
+- 6/3 Merge pull request
+- 6/4 README.md 수정
+- 6/8 Pytest document에 있는 코드 업로드
+- 6/8 Pytest에 실행 및 업로드
+- 6/9 영문 static page 작업 및 업로드
